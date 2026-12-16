@@ -19,11 +19,10 @@ INGREDIENTS = (
 STEPS = (
     "Boil the noodles 3 minutes, drain, and drop them straight back "
     "into the still-hot pot.",
-    "Add peanut butter and sriracha; stir hard for 30 seconds. The "
-    "residual heat melts it into a glossy sauce clinging to every "
-    "strand, nothing pooling at the bottom.",
-    "Twirl, taste, add more sriracha if the night calls for it, and "
-    "eat from the pot.",
+    "Add peanut butter and sriracha; stir 30 seconds. Residual "
+    "heat melts it into a glossy sauce clinging to every strand.",
+    "Rest 20 seconds so the sauce thickens and coats, then twirl, "
+    "taste, add more sriracha, and eat from the pot.",
 )
 
 WHY_IT_WORKS = (
